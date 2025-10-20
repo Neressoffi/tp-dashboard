@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tp-Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app">
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="logo"></div>
+                <span>intelly</span>
+            </div>
+            <nav class="menu">
+                <a class="menu-item active" href="#">Dashboard</a>
+                <a class="menu-item" href="#">Order</a>
+                <a class="menu-item" href="#">Report</a>
+                <a class="menu-item" href="#">Track</a>
+                <a class="menu-item" href="#">Maintenance</a>
+                <div class="menu-title">System</div>
+                <a class="menu-item" href="#">Master Data</a>
+                <a class="menu-item" href="#">User</a>
+                <a class="menu-item" href="#">Role</a>
+            </nav>
+        </aside>
+
+        <div class="content">
+            <header class="topbar">
+                <div class="container">
+                    <input class="search" placeholder="Search" />
+                    <div class="user">
+                        <div class="avatar"></div>
+                        <span>Delicious Burger</span>
+                    </div>
+                </div>
+            </header>
+
+            <main class="main container">
+                <div class="stack">
+                <h1 class="page-title">Dashboard</h1>
+
+                <section class="cards">
+                    <div class="card card--green">
+                        <div class="card-icon"></div>
+                        <div class="card-info">
+                            <div class="card-value">2,409 <span class="trend up">+2.1%</span></div>
+                            <div class="card-label">Jumlah Pemesan</div>
+                        </div>
+                    </div>
+                    <div class="card card--purple">
+                        <div class="card-icon"></div>
+                        <div class="card-info">
+                            <div class="card-value">68,9%</div>
+                            <div class="card-label">Pesanan Selesai</div>
+                        </div>
+                    </div>
+                    <div class="card card--purple">
+                        <div class="card-icon"></div>
+                        <div class="card-info">
+                            <div class="card-value">68,9%</div>
+                            <div class="card-label">KPI Driver</div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon"></div>
+                        <div class="card-info">
+                            <div class="card-value">3.509</div>
+                            <div class="card-label">Total Customer</div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="panels-row">
+                    <div class="panel panel-chart">
+                        <div class="panel-header">
+                            <h2>Statistik Pemesanan</h2>
+                            <button class="date-btn">18/12/2021</button>
+                        </div>
+                        <div class="chart">
+                            <div class="bars">
+                                <div class="bar"></div>
+                                <div class="bar"></div>
+                                <div class="bar"></div>
+                                <div class="bar"></div>
+                                <div class="bar"></div>
+                                <div class="bar"></div>
+                                <div class="bar"></div>
+                                <div class="bar"></div>
+                                <div class="bar"></div>
+                                <div class="bar"></div>
+                                <div class="bar"></div>
+                                <div class="bar"></div>
+                            </div>
+                            <div class="months">
+                                <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>Mei</span><span>Jun</span><span>Jul</span><span>Agt</span><span>Sep</span><span>Okt</span><span>Nov</span><span>Des</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="panel panel-side">
+                        <div class="panel-header">
+                            <h2>Customer Pemesan Terbanyak</h2>
+                        </div>
+                        <ul class="customers">
+                            <li><span>PT Javan Cipta Solusi</span><b>450</b></li>
+                            <li><span>CV ARBCI</span><b>449</b></li>
+                            <li><span>CV Ougry Tresna</span><b>443</b></li>
+                            <li><span>PT Insan Cipta Solusi</span><b>420</b></li>
+                            <li><span>PT Mitra Informatika</span><b>412</b></li>
+                            <li><span>PT Gamatechno Indonesia</span><b>411</b></li>
+                            <li><span>Patra Jasa</span><b>390</b></li>
+                            <li><span>Patra Arun Badak</span><b>387</b></li>
+                            <li><span>Pertamina RU V</span><b>361</b></li>
+                            <li><span>PT Pertamina Kilang</span><b>355</b></li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section class="panel">
+                    <div class="panel-header">
+                        <h2>Overview Pemesanan</h2>
+                        <input class="mini-search" placeholder="Search..." />
+                    </div>
+                    <div class="table-wrapper">
+                        <table class="table">
+                            <thead>
+                                <tr>
+                                    <th>No</th>
+                                    <th>Nama Customer</th>
+                                    <th>Jenis</th>
+                                    <th>Kuantitas</th>
+                                    <th>Tanggal Pengiriman</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>1</td>
+                                    <td>Brad Simmons</td>
+                                    <td>Pertamax</td>
+                                    <td>2000 Liter</td>
+                                    <td>21 Desember 2021</td>
+                                </tr>
+                                <tr>
+                                    <td>2</td>
+                                    <td>Jessie Clarson</td>
+                                    <td>Turbo</td>
+                                    <td>2000 Liter</td>
+                                    <td>20 Desember 2021</td>
+                                </tr>
+                                <tr>
+                                    <td>3</td>
+                                    <td>Brad Simmons</td>
+                                    <td>Pertamax</td>
+                                    <td>2000 Liter</td>
+                                    <td>21 Desember 2021</td>
+                                </tr>
+                                <tr>
+                                    <td>4</td>
+                                    <td>John Snow</td>
+                                    <td>Turbo</td>
+                                    <td>1500 Liter</td>
+                                    <td>19 Desember 2021</td>
+                                </tr>
+                                <tr>
+                                    <td>5</td>
+                                    <td>Ana Stone</td>
+                                    <td>Pertalite</td>
+                                    <td>1800 Liter</td>
+                                    <td>18 Desember 2021</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div class="pagination">
+                            <span class="muted">Prev</span>
+                            <button class="page active">1</button>
+                            <button class="page">2</button>
+                            <button class="page">3</button>
+                            <button class="page">4</button>
+                            <button class="page">5</button>
+                            <span class="muted">Next</span>
+                        </div>
+                    </div>
+                </section>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>
+
+
